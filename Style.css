@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8f0ff;
+  text-align: center;
+  margin: 20px;
+}
+
+p {
+  width: 75%;
+  margin: auto;
+  font-size: 18px;
+}
+
+img {
+  width: 300px;
+  margin: 10px;
+  border-radius: 10px;
+  border: 3px solid white;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+ul {
+  text-align: left;
